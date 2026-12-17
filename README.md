@@ -1,6 +1,7 @@
 # λ-JEPA
 
-Code for *λ-JEPA: Spectral Anti-Collapse Regularization for Self-Supervised Learning*. It contains the training
+Code for *λ-JEPA: Spectral Anti-Collapse Regularization for Self-Supervised Learning* (ICLR 2027,
+[OpenReview](https://openreview.net/forum?id=r1H9TwpMFX), [arXiv](https://arxiv.org/abs/2609.35288)). It contains the training
 code for λ-JEPA and for the baselines of the paper (SimCLR, BYOL, VICReg, DINO, LeJEPA, VISReg), each with the
 option of adding SACReg at the backbone, the evaluation protocols, the video trainer, and the two-layer experiments
 of the theory appendix.
@@ -83,13 +84,12 @@ Checkpoints and result files are not included.
 ## Citation
 
 ```bibtex
-@misc{demirel2026lambdajepa,
-      title={$\lambda$-JEPA: Spectral Anti-Collapse Regularization for Self-Supervised Learning},
-      author={Berker Demirel and Clémentine Dominé and Valentino Maiorca and Marco Fumero and Marco Mondelli and Francesco Locatello},
-      year={2026},
-      eprint={2609.35288},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2609.35288},
+@inproceedings{
+demirel2027lambdajepa,
+title={$\lambda$-JEPA: Spectral Anti-Collapse Regularization for Self-Supervised Learning},
+author={Berker Demirel and Clémentine Dominé and Valentino Maiorca and Marco Fumero and Marco Mondelli and Francesco Locatello},
+booktitle={The Fifteenth International Conference on Learning Representations},
+year={2027},
+url={https://openreview.net/forum?id=r1H9TwpMFX}
 }
 ```
